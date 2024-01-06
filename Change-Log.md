@@ -12,6 +12,7 @@ This Change Log is meant to record the planned and executed changes of this wiki
 
 ***
 
+## 0.6.0 - Integrate Crypto Currency
 ## 0.5.0 - Pretrained Model Releases
 ## 0.4.0 - Custom Training Through Config
 ## 0.3.0 - Metrics Graphing and Results
